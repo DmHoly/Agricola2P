@@ -1,5 +1,7 @@
 # Agricola2P
 
+[![CI](https://github.com/DmHoly/Agricola2P/actions/workflows/ci.yml/badge.svg)](https://github.com/DmHoly/Agricola2P/actions/workflows/ci.yml)
+
 Moteur de regles + bots pour **Agricola: Terre d'Elevage** (*All Creatures Big
 and Small*, Uwe Rosenberg), le jeu de placement d'ouvriers a 2 joueurs centre
 sur l'elevage.
